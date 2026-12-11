@@ -1,0 +1,41 @@
+# Virtual environments
+ids-env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and captured traffic
+*.log
+*.pcap
+*.pcapng
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+
+# Backup files
+*.bak
+*.old
+*.tmp
+
+# Local maintenance script
+fix_and_run.sh
